@@ -23,4 +23,4 @@ Ezután a projekt elérhető lesz a böngészőben a http://localhost:5173
 
 🌍 Publikált verzió
 Az alkalmazás elérhető online is a következő címen:
-👉 https://formald.netlify.app
+👉 https://formald.netlify.app](https://formald-a-jovod-sakk.netlify.app)
